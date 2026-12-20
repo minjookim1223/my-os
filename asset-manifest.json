@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/static/css/main.5cb82a0c.chunk.css",
-    "main.js": "/static/js/main.87fb0db3.chunk.js",
-    "main.js.map": "/static/js/main.87fb0db3.chunk.js.map",
+    "main.css": "/static/css/main.896173ab.chunk.css",
+    "main.js": "/static/js/main.452639c9.chunk.js",
+    "main.js.map": "/static/js/main.452639c9.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.4d772f49.js",
     "runtime-main.js.map": "/static/js/runtime-main.4d772f49.js.map",
     "static/js/2.53ab640f.chunk.js": "/static/js/2.53ab640f.chunk.js",
     "static/js/2.53ab640f.chunk.js.map": "/static/js/2.53ab640f.chunk.js.map",
     "index.html": "/index.html",
-    "precache-manifest.9d1d4a286d69b83d48dd28a127601df8.js": "/precache-manifest.9d1d4a286d69b83d48dd28a127601df8.js",
+    "precache-manifest.33669e73e32eb426fe64e808f3c33d60.js": "/precache-manifest.33669e73e32eb426fe64e808f3c33d60.js",
     "service-worker.js": "/service-worker.js",
-    "static/css/main.5cb82a0c.chunk.css.map": "/static/css/main.5cb82a0c.chunk.css.map",
+    "static/css/main.896173ab.chunk.css.map": "/static/css/main.896173ab.chunk.css.map",
     "static/media/atlanta__georgia__united_states.jpg": "/static/media/atlanta__georgia__united_states.2868cae6.jpg",
     "static/media/timeline-loader.js!": "/static/media/weight_training.17323d0b.png",
     "static/media/chengdu__sichuan__china.jpg": "/static/media/chengdu__sichuan__china.737c0cef.jpg",
@@ -40,7 +40,7 @@
   "entrypoints": [
     "static/js/runtime-main.4d772f49.js",
     "static/js/2.53ab640f.chunk.js",
-    "static/css/main.5cb82a0c.chunk.css",
-    "static/js/main.87fb0db3.chunk.js"
+    "static/css/main.896173ab.chunk.css",
+    "static/js/main.452639c9.chunk.js"
   ]
 }
