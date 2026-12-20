@@ -46,7 +46,7 @@ function FinderWindow(props) {
     <Window className="FinderWindow"
             title={activeFinderChild.name}
             iconProps={activeFinderChild.iconProps}
-            defaultWidth={50 * 16} defaultHeight={30 * 16}
+            defaultWidth={53 * 16} defaultHeight={30 * 16}
             contentStyle={{
               overflowX: 'auto',
               flexDirection: 'row',
@@ -138,7 +138,7 @@ function FinderWindow(props) {
                     if (propertyKey === 'image' || propertyKey === 'icon' || propertyKey === 'website') return null;
                     const value = child.content[propertyKey];
                     return (
-                      <div key={propertyKey} className="property">
+                      <div key={propertyKey} className={classes('property', `property-${propertyKey}`)}>
                         <div className="key">{namize(propertyKey)}</div>
                         <div className="value">
                           {

@@ -1,8 +1,9 @@
 {
   "name": "University of Southern California",
   "degree": "Bachelor of Science, Business Administration",
-  "detail": "Concentration in Data Science",
+  "detail": "Concentration in Data Science & Finance",
   "location": "Los Angeles, CA",
   "links": "[https://www.usc.edu/](https://www.usc.edu/)  \n[https://www.marshall.usc.edu/](https://www.marshall.usc.edu/)",
+  "coursework": "**Computer Science**\n\n- CSCI 104 – Data Structures and Object-Oriented Design\n- CSCI 170 – Discrete Methods in Computer Science\n- ITP 116 – Accelerated Programming in Python\n- ITP 216 – Applied Python\n\n**Data Science**\n\n- ITP 449 – Applications of Machine Learning\n- DSO 424 – Applied Time Series Analysis\n- DSO 499 – Python for Business Analytics\n- BUAD 425 – Data Analysis for Decision Making\n- BUAD 310g – Applied Statistics\n- MATH 407 – Probability Theory\n\n**Finance**\n\n- FBE 459 – Financial Derivatives\n- FBE 441 – Investments\n- FBE 421 – Financial Analysis and Valuation\n- BUAD 306 – Corporate Finance\n- BUAD 280 – Financial Accounting\n- BUAD 281 – Managerial Accounting",
   "end": "202105"
 }

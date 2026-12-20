@@ -9,7 +9,7 @@
     flex-direction: column;
 
     &.panel-preview {
-      min-width: 30rem;
+      min-width: 33rem;
       flex: 1;
       border-right: none;
 
@@ -36,9 +36,18 @@
             color: #444;
             line-height: 1.5em;
 
+            &.property-links {
+              line-height: 1.2em;
+            }
+
+            // same width for every school so their columns line up
+            &.property-coursework .value {
+              width: 23.5rem;
+            }
+
             .key {
               font-size: $font-size-small;
-              min-width: 4rem;
+              min-width: 4.5rem;
               color: #999;
               margin-right: .5rem;
               text-align: right;
@@ -54,6 +63,11 @@
                 &:last-child {
                   margin-bottom: 0;
                 }
+              }
+
+              // pull lists up towards the heading above them
+              p + ul {
+                margin-top: -.6em;
               }
 
               a {
@@ -107,6 +121,10 @@
 
     &.panel-preview {
       min-width: auto;
+
+      .preview .property-container .property.property-coursework .value {
+        width: auto;
+      }
 
       .close {
         position: absolute;
